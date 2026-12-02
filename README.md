@@ -1,7 +1,7 @@
 # Hi I'm CaesarMundi 👋
 
 ### Who I am ⚙️
-+ Working as a senior engineer
++ Working as an engineering manager
 + Background in physics, environmental sciences, and music
 
 ### Working on 👁️
